@@ -53,13 +53,7 @@ elif uname -a | grep Linux > /dev/null; then
 fi
 
 # download
-<<<<<<< 243bd53bc782ada6d2ae4bf096786f076d519795
-curl -sL -o ${bin} https://github.com/step-security/gh-setup/releases/download/${tag}/${exe}
-chmod +x ${bin}
-${bin} version
-=======
-curl -sSL --fail --retry 3 -o "${bin}" "https://github.com/k1LoW/gh-setup/releases/download/${tag}/${exe}"
+curl -sSL --fail --retry 3 -o "${bin}" "https://github.com/step-security/gh-setup/releases/download/${tag}/${exe}"
 chmod +x "${bin}"
 "${bin}" version
->>>>>>> 8d35098a6d24d24f99959f27ce0fb71924cdc8f7
 echo "bin=${bin}" >> ${GITHUB_OUTPUT}
